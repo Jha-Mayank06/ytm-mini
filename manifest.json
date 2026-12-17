@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "YT Music Mini",
+  "version": "1.0.0",
+  "description": "A floating always-on-top mini player for YouTube Music with controls and search.",
+  "content_scripts": [
+    {
+      "matches": ["https://music.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "world": "MAIN"
+    }
+  ]
+}
